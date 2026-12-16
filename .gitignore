@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.deps/
+*.class
+.env
+.env.*

@@ -1,0 +1,30 @@
+.waving-portrait {
+  position: relative;
+  width: min(100%, 300px);
+  margin: 0 auto 14px;
+}
+.waving-portrait svg { display: block; width: 100%; height: auto; }
+.waving-portrait figcaption {
+  position: absolute;
+  top: 4%;
+  right: 0;
+  padding: 7px 12px;
+  border-radius: 16px 16px 16px 4px;
+  background: #fffaf4;
+  color: #823a22;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 4px 14px #8d422619;
+}
+.portrait-arm {
+  transform-origin: 175px 177px;
+  animation: portrait-wave 2.8s ease-in-out infinite;
+}
+@keyframes portrait-wave {
+  0%, 60%, 100% { transform: rotate(0); }
+  12%, 36% { transform: rotate(-19deg); }
+  24%, 48% { transform: rotate(10deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .portrait-arm { animation: none; }
+}
