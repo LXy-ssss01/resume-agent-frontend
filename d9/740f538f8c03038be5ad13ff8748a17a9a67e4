@@ -1,0 +1,14 @@
+vercel.json
+  h_6d2c193a382948 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d9740f538f8c03038be5ad13ff8748a17a9a67e4",
+  "prompts": {},
+  "humans": {
+    "h_6d2c193a382948": {
+      "author": "畅畅 <changchang@tsign.cn>"
+    }
+  }
+}
