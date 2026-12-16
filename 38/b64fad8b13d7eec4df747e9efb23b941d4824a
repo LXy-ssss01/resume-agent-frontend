@@ -1,0 +1,57 @@
+.gitignore
+  s_5eaac754203b35::t_14e8f1ff8931e2 1-6
+README.md
+  s_5eaac754203b35::t_a1e2eb4894087c 1-14
+index.html
+  s_5eaac754203b35::t_d52b08b6e1677a 1
+package.json
+  s_5eaac754203b35::t_1d28f7c2804c1d 1-27
+src/features/chat/chat.css
+  s_bcaa1e23152aa7::t_165863e9763d65 1-90
+src/features/chat/chatApi.ts
+  s_5eaac754203b35::t_b1fb5956c7f2cf 1-43
+src/features/resume/ProjectsSection.tsx
+  s_bcaa1e23152aa7::t_2025933ae8b252 1-34
+src/features/resume/data.ts
+  s_bcaa1e23152aa7::t_06f8be172d75ab 1-121
+src/features/resume/wavingPortrait.css
+  s_1a4eb536893add::t_e86f0a2f9f5484 1-30
+src/main.tsx
+  s_5eaac754203b35::t_ff9ce54be569d9 1-9
+tsconfig.json
+  s_5eaac754203b35::t_4de17b37cdf032 1-15
+vite.config.ts
+  s_5eaac754203b35::t_fdca97d8a5510c 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "38b64fad8b13d7eec4df747e9efb23b941d4824a",
+  "prompts": {},
+  "sessions": {
+    "s_1a4eb536893add": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a279fd-a345-7882-9992-56d2297b8996",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "畅畅 <changchang@tsign.cn>"
+    },
+    "s_5eaac754203b35": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23a5f-2d4b-78c3-8387-a8ad13c8f073",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "畅畅 <changchang@tsign.cn>"
+    },
+    "s_bcaa1e23152aa7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cb3-808f-70b1-a94a-8faf9b0924cb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "畅畅 <changchang@tsign.cn>"
+    }
+  }
+}
